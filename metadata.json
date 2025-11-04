@@ -1,0 +1,5 @@
+{
+  "name": "MovieFlix",
+  "description": "A web application with a design inspired by Prime Video, showcasing movies in a modern, dark-themed interface. It features a hero carousel and horizontally scrollable movie rows.",
+  "requestFramePermissions": []
+}
